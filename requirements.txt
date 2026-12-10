@@ -1,0 +1,26 @@
+# ReelSense — pinned to the exact versions this project was built and tested with.
+# Install with:  python -m pip install -r requirements.txt
+
+# --- Web application -------------------------------------------------------
+streamlit==1.68.0
+
+# --- Data handling ---------------------------------------------------------
+pandas==3.0.2
+numpy==2.4.4
+pyarrow==26.0.1          # parquet caches for the cleaned dataset
+
+# --- Machine learning & statistics ----------------------------------------
+scikit-learn==1.9.1      # evaluation metrics (ROC-AUC, precision/recall, ...)
+scipy==1.17.1
+
+# --- Visualisation ---------------------------------------------------------
+plotly==7.2.0            # interactive charts inside Streamlit
+matplotlib==3.10.8       # static figures for the report
+seaborn==0.13.2
+
+# --- Report generation -----------------------------------------------------
+python-docx==1.2.0       # builds reports/ReelSense_Assignment_Report.docx
+Pillow==12.2.0
+
+# --- Testing ---------------------------------------------------------------
+pytest==9.2.0
