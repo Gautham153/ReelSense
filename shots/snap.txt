@@ -1,0 +1,6 @@
+﻿- link "Skip to main content" [ref=e332]
+- region "Sidebar" [ref=e333]
+- main "UnboundLocalError: cannot access local variable 'page_title' where it is not associated with a value" [ref=e334] focusable [tabindex]
+  - button "Copy" [ref=e335]
+  - link "Ask Google" [ref=e336]
+  - link "Ask ChatGPT" [ref=e337]
